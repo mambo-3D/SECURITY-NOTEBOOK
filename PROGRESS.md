@@ -34,4 +34,19 @@
 5. Document mistakes.
 6. Prioritize understanding over completion numbers.
 
-Last updated: 2026-11-30
+## Latest Learning Update — 2 December 2026
+
+### PortSwigger Web Security Academy
+
+Overall progress: 32/52
+
+Authentication:
+- Username enumeration via different responses — SOLVED
+- 2FA simple bypass — SOLVED
+
+SSRF:
+- Basic SSRF against the local server — SOLVED
+- Basic SSRF against another back-end system — SOLVED
+
+Current module:
+- File upload vulnerabilities
