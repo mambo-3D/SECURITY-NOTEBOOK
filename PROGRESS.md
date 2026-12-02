@@ -50,3 +50,9 @@ SSRF:
 
 Current module:
 - File upload vulnerabilities
+
+## File Upload Security — 2 December 2026
+
+- Remote Code Execution via Web Shell Upload — SOLVED
+- Studied file upload, storage, retrieval and server-side execution.
+- Practiced identifying the difference between static file serving and code execution.
