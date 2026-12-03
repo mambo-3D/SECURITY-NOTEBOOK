@@ -56,3 +56,18 @@ Current module:
 - Remote Code Execution via Web Shell Upload — SOLVED
 - Studied file upload, storage, retrieval and server-side execution.
 - Practiced identifying the difference between static file serving and code execution.
+
+## File Upload Security — December 3, 2026
+
+- Remote code execution via web shell upload — SOLVED
+- Web shell upload via Content-Type restriction bypass — SOLVED
+
+Lessons:
+- File extension validation
+- MIME type validation
+- File content verification
+- Safe file storage
+- Server-side execution risks
+
+Current learning path: 41/52
+Next module: OS Command Injection
