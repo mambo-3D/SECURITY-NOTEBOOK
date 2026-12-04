@@ -71,3 +71,21 @@ Lessons:
 
 Current learning path: 41/52
 Next module: OS Command Injection
+## Learning Update — 4 December 2026
+
+### PortSwigger Web Security Academy
+
+Overall Apprentice progress: 45/52
+
+Completed modules:
+- Authentication
+- Server-Side Request Forgery (SSRF)
+- File Upload Vulnerabilities
+
+Current module:
+- OS Command Injection
+
+Current lab:
+- Lab: OS command injection, simple case
+
+Status: In progress
