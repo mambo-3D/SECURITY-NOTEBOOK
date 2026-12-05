@@ -89,3 +89,18 @@ Current lab:
 - Lab: OS command injection, simple case
 
 Status: In progress
+## Milestone — December 5, 2026
+
+Server-side Vulnerabilities Apprentice: COMPLETED
+
+Progress: 52/52
+
+Topics completed:
+- Authentication
+- Server-Side Request Forgery
+- File Upload Vulnerabilities
+- OS Command Injection
+- SQL Injection
+
+Final lab documented:
+- OS command injection, simple case
